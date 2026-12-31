@@ -1,77 +1,51 @@
 # Olá, sou Danilo Nolêto 👋
 
-**Product Manager / Product Owner · Discovery técnico · IA aplicada ao trabalho de produto**
+**Product Manager / Product Owner · SaaS B2B, ERP e RH · Discovery técnico e IA aplicada**
 
-Ajudo a transformar problemas de negócio em requisitos claros, decisões de produto e entregas verificáveis. Uso IA para investigar sistemas, explorar soluções e organizar conhecimento que outras pessoas possam utilizar.
+Trabalho com tecnologia desde 2012 e com produto desde 2021. Comecei no suporte e na implantação de ERP, e isso me aproxima tanto de quem usa o sistema quanto de quem precisa construí-lo e mantê-lo.
 
-Minha trajetória passa por suporte, implantação de ERP, análise de negócios e gestão de produtos. Essa base me aproxima tanto de quem usa o sistema quanto de quem precisa construí-lo e mantê-lo.
+## Resultados em produto
 
-## Como posso contribuir com um time
+- **Adoção de aplicativo de campo (iRancho):** conduzi o discovery e o MVP do BOSS, assistente de voz com operação offline. O uso do aplicativo passou de **15% para 80% em 45 dias**, em uma carteira de cerca de 116 clientes antigos.
+- **Suporte a integrações (iRancho):** criei agentes de IA para CS e suporte. Chamados de API que ficavam parados por até 4 dias passaram a ser resolvidos em **menos de uma hora**.
+- **Automação entre suporte e engenharia (iRancho):** integrei HubSpot, Jira e GitHub com n8n. Foram **mais de 2,5 mil cards atualizados** e um passivo de 4 anos saneado.
+- **Workflow de afastamentos (LG lugar de gente):** entrevistei clientes e desenhei o fluxo de validação. Um processo de 2 a 3 semanas por mês passou a cerca de **45 minutos por time**, segundo levantamento com os clientes.
 
-- **Preparar melhores conversas com engenharia:** investigar regras existentes, exceções e dependências antes do refinamento, usando documentação, SQL e análise de código assistida por IA.
-- **Tornar ideias testáveis:** delimitar o problema, definir um MVP e preparar protótipos e critérios de aceite.
-- **Organizar o trabalho com agentes:** estruturar contexto, responsabilidades, tarefas e pontos de revisão, mantendo as decisões de produto sob responsabilidade humana.
-- **Facilitar a adoção de IA:** transformar experiências em skills, exemplos e guias reutilizáveis, com fontes, premissas e limitações explícitas.
-- **Dar continuidade às entregas:** registrar decisões, evidências e pendências para que a próxima pessoa ou sessão consiga retomar o trabalho.
-
-## Projetos que mostram essa prática
+## Projetos
 
 ### [Escala do Reino](https://github.com/dgnoleto/escala-do-reino)
-**Da definição do produto à coordenação de uma implementação assistida por IA.**
+Aplicação web para organizar eventos e equipes de uma igreja, em piloto com acesso restrito.
 
-Projeto para organizar eventos e equipes de uma igreja, com regras de acesso, responsabilidades e planejamento.
+Sou responsável pelo produto: defino prioridades, regras, recorte do MVP e critérios de aceite. Agentes de IA apoiam a especificação, a implementação e a revisão técnica, e o aceite é sempre humano.
 
-Como responsável pelo produto, defino prioridades, regras, recorte do MVP e critérios de aceite. O processo documentado distribui tarefas entre ferramentas de IA para especificação, implementação e revisão técnica, com aceite humano e revisão proporcional ao risco.
+[PRD](https://github.com/dgnoleto/escala-do-reino/blob/main/docs/PRD.md) · [Fluxo de trabalho com agentes](https://github.com/dgnoleto/escala-do-reino/blob/main/docs/operacao/FLUXO-MULTIAGENTE.md) · [Estado atual](https://github.com/dgnoleto/escala-do-reino/blob/main/docs/ESTADO-ATUAL.md)
 
-O projeto permite acompanhar como requisitos se conectam a contratos, código e evidências de validação. Também distingue testes simulados, ensaios em banco, integração HTTP e jornadas na interface.
+### Bovitel
+Produto em fase inicial para hotelaria bovina: acompanha o gado de terceiros em confinamento, da reserva de vagas até a saída e o acerto entre confinador e pecuarista.
 
-**Veja:** [PRD](https://github.com/dgnoleto/escala-do-reino/blob/main/docs/PRD.md) · [Papéis e responsabilidades](https://github.com/dgnoleto/escala-do-reino/blob/main/AGENTS.md) · [Fluxo de trabalho com agentes](https://github.com/dgnoleto/escala-do-reino/blob/main/docs/operacao/FLUXO-MULTIAGENTE.md).
-
-**Estágio:** em desenvolvimento e homologação. Entregas, ambientes e limites de validação estão registrados no [estado atual](https://github.com/dgnoleto/escala-do-reino/blob/main/docs/ESTADO-ATUAL.md), com as datas das respectivas verificações.
+Estou na etapa de definição, com PRD, regras de negócio, jornadas operacionais e modelo de dados em revisão. O repositório é privado por enquanto.
 
 ### [Claude Code for PM](https://github.com/dgnoleto/claude-code-for-pm)
-**Experiências com IA transformadas em recursos reutilizáveis para produto.**
+Nove skills, com guias e exemplos, para PMs e POs priorizarem, prototiparem, revisarem especificações e analisarem impacto.
 
-Nove skills, guias e exemplos para priorização, prototipação, revisão de especificações, investigação de regras de negócio e análise de impacto.
-
-A proposta é ajudar PMs e POs a trabalhar sobre problemas e materiais concretos, explicitar lacunas e preparar artefatos para revisão.
-
-**Experimente:** [priorização com dados incompletos](https://github.com/dgnoleto/claude-code-for-pm/blob/main/examples/priorizacao/entrada.md) · [briefing de prototipação](https://github.com/dgnoleto/claude-code-for-pm/blob/main/examples/prototipacao/entrada.md).
-
-**Estágio:** skills e exemplos publicados. Exemplos sintéticos; o repositório documenta os limites de validação e não publica um benchmark de qualidade das respostas.
+[Exemplo de priorização com dados incompletos](https://github.com/dgnoleto/claude-code-for-pm/blob/main/examples/priorizacao/entrada.md)
 
 ### [Code Discovery Toolkit](https://github.com/dgnoleto/code-discovery-toolkit)
-**Evidências técnicas para discutir sistemas legados e decisões de produto.**
+Metodologia, prompts e um analisador em Python para entender sistemas legados com pouca documentação e transformar os achados em perguntas de refinamento e backlog.
 
-Metodologia, prompts, modelos de relatório e um analisador Python para apoiar a investigação de repositórios com pouca documentação.
-
-Ajuda a transformar sinais do código em perguntas para refinamento, discussão de riscos e preparação de backlog. Duplicações e possíveis arquivos não referenciados são candidatos para investigação e validação humana.
-
-**Veja:** [demonstração didática](https://github.com/dgnoleto/code-discovery-toolkit/tree/main/examples/demo) · [contexto de negócio](https://github.com/dgnoleto/code-discovery-toolkit/blob/main/docs/contexto-negocio-guia.md).
+[Demonstração](https://github.com/dgnoleto/code-discovery-toolkit/tree/main/examples/demo)
 
 ### [Davi vs Filisteus](https://github.com/dgnoleto/davi-vs-filisteus)
-**Laboratório pessoal de produto, aprendizado e experimentação com IA.**
+Jogo mobile em Godot, meu laboratório pessoal. O PRD está na quarta versão, depois de uma mudança de direção do produto.
 
-Jogo em evolução, com PRDs, especificações, protótipos anteriores em JavaScript/Phaser e uma base em Godot.
+## Como trabalho
 
-Exercito a passagem da ideia para regras, incrementos e critérios de aceite, com apoio de IA na construção e na investigação. O projeto reúne materiais de diferentes etapas de desenvolvimento.
+- Investigo regras, exceções e dependências antes do refinamento, com documentação, SQL e análise de código assistida por IA.
+- Delimito o problema e testo a ideia com MVP e protótipo antes de construir.
+- Registro decisões, evidências e pendências para que outra pessoa consiga continuar o trabalho.
 
-## Experiência em contextos profissionais
+**Ferramentas:** SQL/T-SQL, Power BI, n8n, Jira, HubSpot, GitHub, Claude Code
 
-**iRancho / BOSS — discovery no campo**  
-Participei da construção de uma solução de lançamentos por voz para a operação pecuária, com discovery, identificação de barreiras de uso, mapeamento de expressões do campo, especificação e alinhamento técnico.
-
-**Safebeef — entendimento de legado**  
-Utilizei análise de código assistida por IA para recuperar regras de um sistema com pouca documentação e apoiar especificações, manuais e demandas com referências ao código.
-
-**Automação e integrações**  
-Trabalhei com fluxos entre suporte e engenharia, incluindo n8n e integração entre HubSpot e GitHub.
-
-**ERP e HCM — base de negócio e operação**  
-Minha experiência em MICROSUM, Saibweb e LG lugar de gente reúne implantação, suporte, requisitos, regras de negócio, SQL e colaboração entre clientes e equipes técnicas.
-
-## Vamos conversar
-
-Tenho interesse em desafios de produto que combinem entendimento da operação, colaboração com engenharia e adoção prática de IA no trabalho do time.
+## Contato
 
 [LinkedIn](https://www.linkedin.com/in/danilog-noleto) · [E-mail](mailto:danilonoleto_@hotmail.com)
